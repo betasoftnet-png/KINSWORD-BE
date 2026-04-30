@@ -1,0 +1,10 @@
+Django>=4.2.0
+djangorestframework
+django-cors-headers
+python-dotenv
+psycopg2-binary
+aiohttp
+beautifulsoup4
+Pillow
+asgiref
+gunicorn

@@ -8,7 +8,7 @@ load_dotenv(BASE_DIR / ".env")
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "unsafe-default")
 DEBUG = os.getenv("DJANGO_DEBUG", "True") == "True"
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".ngrok-free.dev", "nicely-unsated-brendon.ngrok-free.dev"]
 
 INSTALLED_APPS = [
     # Django defaults
@@ -26,6 +26,7 @@ INSTALLED_APPS = [
     # Local apps
     "users",
     "search",
+    "chat",
 ]
 
 MIDDLEWARE = [
