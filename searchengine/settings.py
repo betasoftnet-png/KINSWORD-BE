@@ -8,7 +8,7 @@ load_dotenv(BASE_DIR / ".env")
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "unsafe-default")
 DEBUG = os.getenv("DJANGO_DEBUG", "True") == "True"
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".ngrok-free.dev", "nicely-unsated-brendon.ngrok-free.dev"]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".ngrok-free.dev", "nicely-unsated-brendon.ngrok-free.dev", "api.kinsword.com"]
 
 INSTALLED_APPS = [
     # Django defaults
@@ -101,6 +101,8 @@ REST_FRAMEWORK = {
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://www.kinsword.com",
+    "https://api.kinsword.com",
 ]
 
 # Media files (Images, etc.)
